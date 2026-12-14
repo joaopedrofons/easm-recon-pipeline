@@ -1,0 +1,2 @@
+# infraestrutura do alvo fora das raízes de escopo
+acme-dns.example

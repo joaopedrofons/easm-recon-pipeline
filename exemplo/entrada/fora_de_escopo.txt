@@ -1,0 +1,5 @@
+# exclusões do programa
+suporte.acme.example
+*.legado.acme.example
+blog.acme.example (só crítico, ex. RCE)
+*dev* / *staging* (sem bounty)
