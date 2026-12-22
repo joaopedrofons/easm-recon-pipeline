@@ -1,0 +1,73 @@
+{"host": "www.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.10"]}
+{"host": "app.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.10"]}
+{"host": "api.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.10"]}
+{"host": "status.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.10"]}
+{"host": "ajuda.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.10"]}
+{"host": "arquivos.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.10"]}
+{"host": "formularios.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.10"]}
+{"host": "blog.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.10"]}
+{"host": "f252e6b438.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "65269e0d37.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "ca6a3a450.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "d2128b2f33.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "18892f902b.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "955d9dc9f8.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "e80ed90475.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "3681e74ef5.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "16099950d8.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "6b6f03675a.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "3d11e20b8f.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "8d1738f7d9.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "f6cad4a26.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "90d3ac94af.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "f21fb17c23.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "a139263059.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "95a09f76b5.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "ff29d0da9.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "9593bd04cf.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "c658cda14.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "38f9ebdacc.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "8e0becd7b0.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "22dbc496cb.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "6b4a23d596.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "8a24ede6a4.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "921e27a1c0.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "8f4ef8aa38.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "aed0eda82f.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "1a2e44158b.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "9294e3bf91.notas.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.20"], "cname": ["borda.acme-dns.example"]}
+{"host": "cliente0.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.164", "198.51.100.49", "198.51.100.96", "198.51.100.25"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente1.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.141", "198.51.100.183", "198.51.100.17", "198.51.100.145"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente2.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.16", "198.51.100.159", "198.51.100.53", "198.51.100.128"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente3.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.175", "198.51.100.137", "198.51.100.110", "198.51.100.199"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente4.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.81", "198.51.100.120", "198.51.100.150", "198.51.100.237"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente5.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.117", "198.51.100.93", "198.51.100.77", "198.51.100.64"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente6.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.204", "198.51.100.47", "198.51.100.179", "198.51.100.200"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente7.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.63", "198.51.100.21", "198.51.100.148", "198.51.100.77"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente8.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.135", "198.51.100.127", "198.51.100.225", "198.51.100.88"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente9.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.187", "198.51.100.115", "198.51.100.74", "198.51.100.156"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente10.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.251", "198.51.100.19", "198.51.100.31", "198.51.100.132"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente11.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.108", "198.51.100.43", "198.51.100.194", "198.51.100.88"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente12.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.39", "198.51.100.239", "198.51.100.126", "198.51.100.108"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente13.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.11", "198.51.100.247", "198.51.100.172", "198.51.100.20"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente14.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.196", "198.51.100.143", "198.51.100.147", "198.51.100.203"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente15.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.225", "198.51.100.210", "198.51.100.81", "198.51.100.88"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente16.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.178", "198.51.100.90", "198.51.100.153", "198.51.100.128"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente17.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.149", "198.51.100.205", "198.51.100.117", "198.51.100.18"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente18.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.216", "198.51.100.24", "198.51.100.242", "198.51.100.70"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente19.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.122", "198.51.100.179", "198.51.100.171", "198.51.100.17"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente20.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.16", "198.51.100.188", "198.51.100.180", "198.51.100.80"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente21.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.166", "198.51.100.148", "198.51.100.175", "198.51.100.211"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente22.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.115", "198.51.100.73", "198.51.100.184", "198.51.100.99"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente23.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.228", "198.51.100.172", "198.51.100.89", "198.51.100.6"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "cliente24.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["198.51.100.241", "198.51.100.119", "198.51.100.91", "198.51.100.44"], "cname": ["d1abc.cdn-terceiro.example"]}
+{"host": "acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.30"]}
+{"host": "painel.acme-docs.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.31"]}
+{"host": "api-dev.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.40"]}
+{"host": "staging.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.40"]}
+{"host": "intra-admin.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["10.20.30.40"]}
+{"host": "intra-ldap.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["10.20.30.40"]}
+{"host": "velho-cdn.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "cname": ["dzzz.cdn-terceiro.example"]}
+{"host": "velho-lb.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "cname": ["lb-123456.nuvem.example"]}
+{"host": "eventos.acme.example", "status_code": "NOERROR", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["203.0.113.50"], "cname": ["eventos.saas-terceiro.example"]}
+{"host": "sumiu-1.acme.example", "status_code": "NXDOMAIN", "timestamp": "2026-01-10T12:00:00.000000000-03:00", "a": ["192.0.2.1"]}

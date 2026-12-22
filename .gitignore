@@ -1,0 +1,10 @@
+alvo.conf
+escopo/
+saida/
+exemplo/saida/
+ratelimit-lab/resultados/*
+!ratelimit-lab/resultados/resumo_2026-12-14.jsonl
+ratelimit-lab/lab.pem
+__pycache__/
+.pytest_cache/
+*.log
